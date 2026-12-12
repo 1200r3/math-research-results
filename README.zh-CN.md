@@ -7,3 +7,5 @@
 | QP01：彩色限制分拆的离散 Laguerre 不等式 | 指定二参数族最终严格正性的必要充分分类、超阈值负性、奇数临界分支；作者已提交两个原目标的无条件Lean证明 | 已通过主库独立陈述核对与形式化审计；更广的Problem 5.6未全部解决；全球优先权不确定 | [项目摘要](projects/qp01/README.md) · [论文PDF](projects/qp01/paper/2026-11-05-correction/main.pdf) |
 
 公开署名1200。代码及Lean采用MIT；论文与文字采用CC BY 4.0。本公开成果库与私有协作库分别建立，不同步原始收件箱、数据库、会话锁或其他未选择项目。
+
+**计算工具** · [P01 · 按指定最短圈数构造加权图](projects/weighted-cage-targets/README.md) · 含独立计数器与使用示例。

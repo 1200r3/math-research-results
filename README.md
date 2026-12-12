@@ -15,3 +15,5 @@ Each project explains what has been solved, the exact parameter range, evidence,
 Author: **1200**. Code and Lean proofs: MIT. Paper and authored prose: CC BY 4.0. Third-party dependencies retain their licenses. AI assistance is disclosed in the paper.
 
 Immutable accepted version: [F-fed30c64910e057406f3342025deff71](results/C-bba98a2a8d611310a056937d/F-fed30c64910e057406f3342025deff71/acceptance.json). Export batch: [REL-4e9b51bc0386a1c3a3244d3f](batches/REL-4e9b51bc0386a1c3a3244d3f/index.json). The two exact main targets are formally accepted; supporting cards and broader paper identities retain their explicitly stated scopes.
+
+**Computational tools** · [P01 · Construct a weighted graph by target shortest-cycle count](projects/weighted-cage-targets/README.md) · Python, with a separate cycle checker.
